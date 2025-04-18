@@ -21,3 +21,16 @@ A aplicação serve como base para futuras extensões mais robustas dentro do ec
   - API GraphQL da monday
 
 ## 📦 Estrutura do Projeto
+
+/src /components → Componentes reutilizáveis React /views → Telas (ex: MainView, SettingsView) /utils → Funções auxiliares para integração index.tsx → Ponto de entrada da aplicação
+
+## 🔗 Funcionalidades Implementadas
+- Leitura do contexto atual (ex: `boardId`, `itemId`)
+- Query de dados via GraphQL
+- Comunicação com o iframe da monday
+- Configuração e estruturação usando `monday-cli scaffold`
+
+## 📚 Próximos Passos
+- Estender para uma automação customizada
+- Adicionar escrita de dados nos boards
+- Criar exemplo com formulário dinâmico baseado no schema da coluna
