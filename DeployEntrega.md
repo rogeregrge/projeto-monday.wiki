@@ -42,8 +42,4 @@ O projeto foi publicado com sucesso em produção utilizando a plataforma **Verc
 ## 🔗 Estrutura de URLs
 
 - **Ambiente de Desenvolvimento (ngrok)**: `https://8a2b-000-000-000-00.ngrok-free.app/`
-<<<<<<< HEAD
 - **Ambiente de Produção (Vercel)**: `https://projeto-monday.vercel.app/`
-=======
-- **Ambiente de Produção (Vercel)**: `https://projeto-monday.vercel.app/`
->>>>>>> 0a6dfe2972e2b317def4471e83e39b2e78c5b55b
