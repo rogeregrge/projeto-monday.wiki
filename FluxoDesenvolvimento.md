@@ -7,7 +7,7 @@
    - Criação do board na monday.
    - Implementação da app com `monday-sdk-js`.
 3. Testes locais: usando `ngrok` e ambiente de desenvolvimento da monday.
-4. Validação no ambiente de staging.
+4. Validação no ambiente de staging ou produção.
 5. Deploy.
 
 ## Quadro de Tarefas

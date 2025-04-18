@@ -1,7 +1,19 @@
-# 🛠️ Ferramentas
+# 🛠️ Ferramentas Utilizadas
 
-- **monday-cli**: scaffold de apps
-- **React**: interface do app
-- **ngrok**: tunelamento local
-- **GraphQL**: comunicação com a API
-- **Vite**: bundler e servidor local
+## Desenvolvimento
+- React + Vite
+- TypeScript
+- `monday-sdk-js`
+- GraphQL API da monday
+
+## Tunelamento
+- Ngrok
+
+## Produção
+- Vercel
+
+## Versionamento
+- Git + GitHub
+
+## Comunicação
+- iframe da monday

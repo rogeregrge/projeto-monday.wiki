@@ -1,9 +1,19 @@
 # 📘 Documentação do Projeto - projeto-monday | monday.com
 
-Bem-vindo à documentação oficial do projeto **projeto-monday** na plataforma **monday.com**. Este projeto foi desenvolvido manualmente com React e Vite, demonstrando como integrar uma aplicação com o SDK e API da monday.com, sem utilizar o scaffolding automático `monday-cli`.
+Bem-vindo à documentação oficial do projeto **projeto-monday**, desenvolvido com React e Vite para integrar aplicações externas à plataforma **monday.com**.
+
+Este projeto demonstra como consumir dados, utilizar contexto da plataforma e publicar uma app funcional na monday sem utilizar o `monday-cli`.
+
+---
 
 ## 📄 Índice
 
-- [Visão Geral](./VisaoGeral.md)
-- [Integração com a monday.com](./IntegracaoMonday.md)
-- [Deploy e Entrega](./DeployEntrega.md)
+- [Visão Geral](VisaoGeral)
+- [Integração com a monday.com](IntegracaoMonday)
+- [Deploy e Entrega](DeployEntrega)
+- [Fluxo de Desenvolvimento](FluxoDesenvolvimento)
+- [Git Flow e Branches](GitFlowBranches)
+- [Padrões de Commits](PadroesCommits)
+- [Code Review](CodeReview)
+- [Padrões de Código](PadroesCodigo)
+- [Ferramentas Utilizadas](FerramentasUtilizadas)
