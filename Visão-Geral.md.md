@@ -4,9 +4,11 @@
 Hello World – Integração com monday.com
 
 ## 🎯 Objetivo
-Este projeto foi criado como parte de um desafio técnico para demonstrar domínio na criação de aplicações conectadas à plataforma monday.com. A proposta envolve o uso do SDK oficial da monday, com leitura de contexto, integração com boards e renderização de views dentro do ambiente da plataforma.
+Este projeto foi desenvolvido com o objetivo de demonstrar uma integração personalizada com a plataforma monday.com, sem o uso do scaffolding automático (`monday-cli`, atualmente depreciado).
 
-A aplicação serve como base para futuras extensões mais robustas dentro do ecossistema da monday, como automações, widgets, dashboards e formulários personalizados.
+A aplicação foi construída do zero utilizando React com Vite e integra o SDK oficial da monday para consumo de dados contextuais e comunicação entre a aplicação e a plataforma via iframe.
+
+Este projeto serve como base para aplicações futuras mais robustas, como dashboards customizados, widgets e automações específicas dentro do ecossistema da monday.
 
 ## 👨‍💻 Desenvolvedor Responsável
 - **Rogério Vidal**  
@@ -14,23 +16,24 @@ A aplicação serve como base para futuras extensões mais robustas dentro do ec
 
 ## 🛠️ Tecnologias Utilizadas
 - **Frontend**: React + Vite
-- **Backend (local)**: Node.js + Express
-- **Tunelamento**: ngrok
-- **Integração com plataforma**:
+- **Tunelamento local**: ngrok
+- **Integração com monday**:
   - SDK oficial `monday-sdk-js`
-  - API GraphQL da monday
+  - API GraphQL
 
 ## 📦 Estrutura do Projeto
+
 
 /src /components → Componentes reutilizáveis React /views → Telas (ex: MainView, SettingsView) /utils → Funções auxiliares para integração index.tsx → Ponto de entrada da aplicação
 
 ## 🔗 Funcionalidades Implementadas
-- Leitura do contexto atual (ex: `boardId`, `itemId`)
-- Query de dados via GraphQL
-- Comunicação com o iframe da monday
-- Configuração e estruturação usando `monday-cli scaffold`
+- Leitura do contexto atual (`boardId`, `itemId`) via SDK
+- Queries de dados via GraphQL da monday
+- Comunicação com o iframe de embed
+- Configuração feita manualmente no ambiente de desenvolvedor da monday
+- Testes realizados com sucesso em produção utilizando a Vercel
 
 ## 📚 Próximos Passos
-- Estender para uma automação customizada
 - Adicionar escrita de dados nos boards
-- Criar exemplo com formulário dinâmico baseado no schema da coluna
+- Criar formulários dinâmicos baseados no schema da monday
+- Testar deploy em ambiente público (ex: Vercel, Railway)
